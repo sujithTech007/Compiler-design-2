@@ -1,0 +1,7 @@
+File,Line_Number,Token
+A.c,1,int
+A.c,1,x
+A.c,1,=
+A.c,2,if
+A.c,2,(
+A.c,3,)
